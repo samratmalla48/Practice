@@ -1,5 +1,3 @@
-import { number, string } from "mathjs";
-import { Timestamp } from "mongodb";
 import mongoose from "mongoose";
 
 // creating schema for user
@@ -16,11 +14,11 @@ const userSchema = new mongoose.Schema(
       unique: true,
     },
     password: {
-      type: string,
+      type: String,
       required: true,
     },
     phone: {
-      type: number,
+      type: Number,
       required: true,
       unique: true,
     },
